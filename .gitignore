@@ -10,3 +10,6 @@ __pycache__/
 
 # virtuele omgeving
 .venv/
+
+# Spyder-project
+.psyproject/

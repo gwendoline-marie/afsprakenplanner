@@ -8,8 +8,8 @@ class Locatie:
     adres: str = ""
     contact: str = ""
     link: str = ""
-    code: str = ""
-    wachtwoord: str = ""
+    vergader_id: str = ""
+    toegangscode: str = ""
     id: int | None = None
     
     def __str__(self):
