@@ -52,3 +52,15 @@ def details(afspraak_id):
     if afspraak.locatie_id is not None:
         locatie = locatie_repository.haal_op_id(afspraak.locatie_id)
     return afspraak, locatie
+
+
+def alle_afspraken():
+    return afspraak_repository.haal_alle()
+
+
+def komende_afspraken():
+    return afspraak_repository.haal_komende()
+
+
+def alle_locaties():
+    return locatie_repository.haal_alle()
