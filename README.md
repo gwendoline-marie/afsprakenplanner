@@ -51,6 +51,7 @@ Copy-Item .env.example .env
 - Wil je de voorbeelddatabank gebruiken? Plaats `afsprakenplanner.db` in de hoofdmap
   (of zet het juiste pad in `DB_PATH`).
 - Bestaat de databank nog niet, dan worden de tabellen automatisch aangemaakt bij de eerste start.
+- Een lege databank vullen met voorbeeldgegevens: `python vul_voorbeelddata.py`
 
 Structuur:
 
@@ -69,6 +70,7 @@ python main.py
 ```
 afsprakenplanner/
 ├── main.py              startpunt
+├── vul_voorbeelddata.py voorbeeldgegevens toevoegen
 ├── config/              instellingen (leest .env)
 ├── domain/              domeinklassen Afspraak en Locatie (dataclasses)
 ├── data/                databanklaag: alle SQL-code
