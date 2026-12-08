@@ -24,7 +24,7 @@ def maak_tabellen():
             )
         """)
         verbinding.execute("""
-            CREATE TABLE IF NOT EXISTS afspraakt (
+            CREATE TABLE IF NOT EXISTS afspraak (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 titel TEXT NOT NULL,
                 datum_tijd TEXT NOT NULL,
