@@ -1,0 +1,12 @@
+# gecompileerde bestanden
+__pycache__/
+*.py[cod]
+
+# databank
+*.db
+
+# instellingen
+.env
+
+# virtuele omgeving
+.venv/
