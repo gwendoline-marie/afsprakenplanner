@@ -13,3 +13,6 @@ __pycache__/
 
 # Spyder-project
 .spyproject/
+
+# gegenereerde rapporten
+*.csv
